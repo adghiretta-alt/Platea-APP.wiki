@@ -12,4 +12,5 @@ La paleta de colors es basa en una escala de tons lila/purpra sobre fons fosc:
 * #e7baf5  
 
 4. Tipografia
-Font Principal:Roboto
+Font Principal:
+* Roboto
